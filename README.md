@@ -1,2 +1,2 @@
 # nepal-earthquake-damage-2015
-This is my project that uses ML to analyze damage levels from earthquake using predictive modeling with showing visualizations through GIS mapping and data visualization 
+This is my project that uses ML to analyze damage levels from earthquake using predictive modeling with showing visualizations through GIS mapping and data visualization. I have not added the dataset used in this project as the csv is very large to be uploaded to GitHub but you can find the datset from Kathmandu Living Labs page: https://kathmandulivinglabs.org/our-work/earthquake-data-portal
